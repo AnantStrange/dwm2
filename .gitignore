@@ -1,0 +1,14 @@
+# Ignore compiled binaries and object files
+dwm
+*.o
+
+# Ignore backup files (if any)
+*~
+*.swp
+
+.cache
+/patches/*
+!/patches/applied/
+.wks
+compile_commands.json
+build/
